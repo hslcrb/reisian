@@ -22,7 +22,10 @@
     "package": "npm run build && electron-builder --config electron-builder.config.cjs --linux --dir",
     "package:win": "npm run build && electron-builder --config electron-builder.config.cjs --win portable",
     "format": "prettier --write src tests electron scripts *.json *.ts *.html *.cjs",
-    "format:check": "prettier --check src tests electron scripts *.json *.ts *.html *.cjs"
+    "format:check": "prettier --check src tests electron scripts *.json *.ts *.html *.cjs",
+    "history:generate": "node scripts/generate-history.mjs",
+    "history:check": "node scripts/generate-history.mjs --check && node --test scripts/history.test.mjs",
+    "history:build": "npm run history:generate && vite build --config docs/history/vite.config.ts"
   },
   "dependencies": {
     "jszip": "^3.10.1",
