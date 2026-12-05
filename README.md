@@ -67,6 +67,8 @@ Open the local URL printed by Vite. The browser surface supports editor developm
 | --- | --- |
 | `npm run format:check` | Check source formatting |
 | `npm run check` | Type checking, unit tests and production build |
+| `npm run history:build` | From the repository root after `npm ci`, build the standalone history site into `docs/history/dist/` |
+| `npm run history:check` | From the repository root after `npm ci`, check generated history freshness and run history tests; also runs before `npm run build` |
 | `npm run test:e2e` | Build and test the production editor in Chromium |
 | `npm run test:desktop` | Native Electron smoke test; needs a display |
 | `npm run package` | Build a Linux unpacked application directory |
