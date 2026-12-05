@@ -1,4 +1,4 @@
-# 2026-12-04 — integrated development history, first checkpoint
+# 2026-12-04 · integrated development history, first checkpoint
 
 ## What changed
 
