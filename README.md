@@ -98,6 +98,12 @@ If Chromium is missing, install the test browser with `npx playwright install ch
 - Linux native and packaged smoke checks ran in a root container with an explicit test-only OS sandbox exception and software graphics. Production Electron keeps context isolation and renderer sandbox settings enabled. Windows artifacts are unsigned and have not been run on Windows; macOS was not built. There is no automatic update service.
 - Interface copy is currently English; project content accepts Korean and other Unicode text. The bilingual documentation does not imply complete interface localization.
 
+## Development history
+
+Read the [Korean, English and Japanese integrated history](docs/history/history.md) for the editor’s evolution, source evidence and verification limits. The implementation handoffs remain in [docs/agent-brain](docs/agent-brain/).
+
+[한·영·일 통합 개발기](docs/history/history.md)에서 편집기의 변화와 구현 근거, 검증 범위를 함께 볼 수 있습니다.
+
 ## Project map
 
 | Path | Responsibility |
